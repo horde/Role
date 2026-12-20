@@ -1,5 +1,4 @@
 {
-    "minimum-stability": "dev",
     "name": "horde/role",
     "description": "PEAR installer role",
     "type": "library",
@@ -17,16 +16,21 @@
             "role": "lead"
         }
     ],
-    "time": "2021-03-13",
-    "repositories": [
-        {
-            "type": "composer",
-            "url": "https://horde-satis.maintaina.com/"
-        }
-    ],
+    "time": "2026-12-19",
+    "repositories": [],
     "require": {
         "php": "^7.4 || ^8"
     },
+    "require-dev": {},
     "suggest": {},
-    "autoload": {}
+    "autoload": {},
+    "autoload-dev": {},
+    "config": {
+        "allow-plugins": {}
+    },
+    "extra": {
+        "branch-alias": {
+            "dev-FRAMEWORK_6_1": "2.x-dev"
+        }
+    }
 }
